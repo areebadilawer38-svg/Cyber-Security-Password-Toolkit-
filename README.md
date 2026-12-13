@@ -22,28 +22,38 @@ Linux (Kali)
 ./password_toolkit
 Windows
 .\password_toolkit.exe
+
 Example Menu
+
 1. Check Password Strength
 2. Generate Secure Password
 3. Exit
+
+
 Password Strength Criteria
+
 Minimum 8 characters
 Uppercase letter
 Lowercase letter
 Number
 Special character
+
 Learning Outcomes
+
 String manipulation
 Functions and loops
 Input validation
 Password security principles
 Secure random number generation
 Cross-platform C++ development
+
 Future Improvements
-Password entropy calculation
-Common password detection
-File-based reports
-OOP implementation
+
+1. Password entropy calculation
+2. Common password detection
+3. File-based reports
+4. OOP implementation
+
 Author
 Areeba Dilawer Husain
 
